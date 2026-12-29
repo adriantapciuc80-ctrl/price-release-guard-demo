@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "name": "Price Release Guard",
+  "publisher": "ADRIAN GLOBAL AI TAPCIUC",
+  "summary": "Offline Python CLI to flag risky catalogue price changes before CSV import.",
+  "availability": "public_demo_only",
+  "purchasable": false,
+  "demo_url": "https://github.com/adriantapciuc80-ctrl/price-release-guard-demo",
+  "catalog_url": "https://adrian-global-ai-tapciuc.nobleeft256.chatgpt.site/shop/",
+  "checkout_url": null
+}
